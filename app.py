@@ -10,7 +10,7 @@ model = joblib.load('xgboost_churn_model.pkl')
 template = pd.read_csv('X_train_ready.csv').head(1) * 0
 
 # --- THE UI (User Interface) ---
-st.title("🛡️ Customer Retention CRM")
+st.title("Customer Retention CRM")
 st.markdown("Enter a customer's profile below to predict if they will cancel their subscription.")
 
 col1, col2 = st.columns(2)
